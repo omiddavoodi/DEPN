@@ -1,0 +1,13 @@
+# Datasets (download with --download), checkpoints and outputs
+data/
+*.pt
+*.pth
+prototypes.png
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
